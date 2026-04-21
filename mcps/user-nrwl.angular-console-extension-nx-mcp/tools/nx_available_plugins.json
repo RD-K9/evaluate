@@ -1,0 +1,8 @@
+{
+  "name": "nx_available_plugins",
+  "description": "Returns a list of available Nx plugins from the core team as well as local workspace Nx plugins.",
+  "arguments": {
+    "type": "object",
+    "properties": {}
+  }
+}
